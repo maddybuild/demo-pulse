@@ -1,0 +1,43 @@
+[
+  {
+    "id": "synthetic-agent-a",
+    "name": "Synthetic Agent A",
+    "class": "Fictional test agent",
+    "warning": null,
+    "concentrations": [
+      {
+        "id": "conc-a",
+        "label": "4 mg/mL (synthetic)",
+        "unit": "mg",
+        "perMl": 4,
+        "amount": 40,
+        "volumeMl": 10
+      }
+    ],
+    "routes": [
+      "IV"
+    ],
+    "contraindications": [],
+    "pearls": [],
+    "indications": [
+      {
+        "id": "synthetic-use",
+        "name": "Synthetic Use",
+        "population": "both",
+        "route": "IV",
+        "doseText": "1 mg/kg IV (synthetic)",
+        "calc": {
+          "mode": "weight",
+          "perKg": 1,
+          "doseUnit": "mg",
+          "maxDose": {
+            "value": 100,
+            "unit": "mg"
+          },
+          "concentrationId": "conc-a",
+          "note": "Fictional."
+        }
+      }
+    ]
+  }
+]

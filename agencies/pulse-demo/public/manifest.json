@@ -1,0 +1,20 @@
+{
+ "name": "PULSE Demo - synthetic demonstration",
+ "short_name": "PULSE Demo",
+ "description": "Synthetic demonstration of the PULSE platform. Not for clinical use.",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#0f3d5e",
+ "theme_color": "#0f3d5e",
+ "lang": "en",
+ "scope": "/",
+ "orientation": "portrait",
+ "icons": [
+  {
+   "src": "/favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}

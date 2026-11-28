@@ -1,0 +1,57 @@
+[
+  {
+    "id": "synthetic-agent-a",
+    "name": "Synthetic Agent A",
+    "classification": "ALS",
+    "brandNames": [],
+    "class": "Fictional test agent",
+    "searchAliases": [
+      "synthetic a"
+    ],
+    "categories": [
+      "Guidelines"
+    ],
+    "protocols": [
+      "SYN1"
+    ],
+    "contraindications": [
+      "Synthetic contraindication."
+    ],
+    "warning": null,
+    "interactions": null,
+    "calculator": {
+      "type": "weight"
+    },
+    "indications": [
+      {
+        "id": "synthetic-use",
+        "name": "Synthetic Use",
+        "classification": "ALS",
+        "protocolIds": [
+          "SYN1"
+        ],
+        "route": [
+          "IV"
+        ],
+        "notes": "Fictional.",
+        "dosing": {
+          "adult": {
+            "dose": "1 mg/kg IV (synthetic)",
+            "administration": null,
+            "frequency": null,
+            "maximum": "100 mg (synthetic)",
+            "notes": null
+          },
+          "peds": {
+            "dose": "1 mg/kg IV (synthetic)",
+            "administration": null,
+            "frequency": null,
+            "maximum": "100 mg (synthetic)",
+            "notes": null
+          }
+        }
+      }
+    ],
+    "notes": null
+  }
+]

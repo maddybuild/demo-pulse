@@ -1,0 +1,128 @@
+{
+ "source": "/home/user/demo-pulse/agencies/pulse-demo/public/admin-studio/data/sample.pdf",
+ "pages": [
+  {
+   "page": 1,
+   "lines": 8,
+   "underlinedSegments": 1
+  }
+ ],
+ "lines": [
+  {
+   "text": "SYNTHETIC SAMPLE DOCUMENT \u2014 fictional content for the PULSE demonstration",
+   "page": 1,
+   "size": 9.0,
+   "bold": false,
+   "color": "000000",
+   "x0": 72.0,
+   "top": 94.8,
+   "underlined": [],
+   "bullet": null,
+   "depth": null,
+   "heading": false
+  },
+  {
+   "text": "Pathway A: Synthetic Breathing Difficulty",
+   "page": 1,
+   "size": 14.0,
+   "bold": true,
+   "color": "000000",
+   "x0": 72.0,
+   "top": 114.8,
+   "underlined": [],
+   "bullet": null,
+   "depth": null,
+   "heading": true
+  },
+  {
+   "text": "Give Synthetic Agent A 2 mg per kg, repeat once after 5 minutes (maximum 6 mg).",
+   "page": 1,
+   "size": 11.0,
+   "bold": false,
+   "color": "000000",
+   "x0": 72.0,
+   "top": 133.2,
+   "underlined": [],
+   "bullet": null,
+   "depth": null,
+   "heading": false
+  },
+  {
+   "text": "Apply the synthetic mask if SpO2 > 94% is not reached.",
+   "page": 1,
+   "size": 11.0,
+   "bold": false,
+   "color": "000000",
+   "x0": 72.0,
+   "top": 149.2,
+   "underlined": [
+    {
+     "start": 33,
+     "end": 34
+    }
+   ],
+   "bullet": null,
+   "depth": null,
+   "heading": false
+  },
+  {
+   "text": "Do not give to a patient under 12 years.",
+   "page": 1,
+   "size": 11.0,
+   "bold": false,
+   "color": "000000",
+   "x0": 72.0,
+   "top": 165.2,
+   "underlined": [],
+   "bullet": null,
+   "depth": null,
+   "heading": false
+  },
+  {
+   "text": "Pathway B: Synthetic Rhythm",
+   "page": 1,
+   "size": 14.0,
+   "bold": true,
+   "color": "000000",
+   "x0": 72.0,
+   "top": 186.8,
+   "underlined": [],
+   "bullet": null,
+   "depth": null,
+   "heading": true
+  },
+  {
+   "text": "Check ETCO2 between 30 and 40 mmHg every 2 minutes.",
+   "page": 1,
+   "size": 11.0,
+   "bold": false,
+   "color": "000000",
+   "x0": 72.0,
+   "top": 205.2,
+   "underlined": [],
+   "bullet": null,
+   "depth": null,
+   "heading": false
+  },
+  {
+   "text": "Adults: 10 units; children: 5 units; maximum 20 units total.",
+   "page": 1,
+   "size": 11.0,
+   "bold": false,
+   "color": "000000",
+   "x0": 72.0,
+   "top": 221.2,
+   "underlined": [],
+   "bullet": null,
+   "depth": null,
+   "heading": false
+  }
+ ],
+ "tables": [],
+ "figures": [],
+ "headings": [
+  "Pathway A: Synthetic Breathing Difficulty",
+  "Pathway B: Synthetic Rhythm"
+ ],
+ "depths": []
+}

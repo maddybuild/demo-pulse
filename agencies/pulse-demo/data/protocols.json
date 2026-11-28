@@ -1,0 +1,216 @@
+[
+  {
+    "id": "synthetic-protocol-a",
+    "code": "SYN1",
+    "title": "Synthetic Protocol A",
+    "category": "Guidelines",
+    "subcategory": "Synthetic",
+    "population": "Adult",
+    "level": "ALS",
+    "tags": [
+      "synthetic"
+    ],
+    "overview": "Fictional protocol used only to exercise the build. It contains no clinical content and is not derived from any agency.",
+    "allLevels": [
+      "Synthetic step one.",
+      "Synthetic step two."
+    ],
+    "medications": [
+      "synthetic-agent-a"
+    ],
+    "relatedProtocols": [],
+    "sourcePages": [],
+    "version": "synthetic",
+    "updated": "2026-10-23"
+  },
+  {
+    "id": "synthetic-protocol-2",
+    "code": "C2",
+    "title": "Synthetic Rhythm Pathway",
+    "category": "Cardiac",
+    "subcategory": "Synthetic",
+    "population": "Adult",
+    "level": "ALS",
+    "tags": [
+      "synthetic"
+    ],
+    "overview": "Fictional pathway for the PULSE demonstration. Synthetic Rhythm Pathway contains placeholder steps only and is not derived from any agency.",
+    "allLevels": [
+      "Synthetic step one for synthetic rhythm pathway (placeholder).",
+      "Synthetic step two (placeholder).",
+      "Synthetic step three (placeholder)."
+    ],
+    "medications": [],
+    "relatedProtocols": [],
+    "sourcePages": [],
+    "version": "synthetic",
+    "updated": "2026-10-23"
+  },
+  {
+    "id": "synthetic-protocol-3",
+    "code": "M3",
+    "title": "Synthetic Breathing Difficulty Pathway",
+    "category": "Medical",
+    "subcategory": "Synthetic",
+    "population": "Adult",
+    "level": "ALS",
+    "tags": [
+      "synthetic"
+    ],
+    "overview": "Fictional pathway for the PULSE demonstration. Synthetic Breathing Difficulty Pathway contains placeholder steps only and is not derived from any agency.",
+    "allLevels": [
+      "Synthetic step one for synthetic breathing difficulty pathway (placeholder).",
+      "Synthetic step two (placeholder).",
+      "Synthetic step three (placeholder)."
+    ],
+    "medications": [
+      "synthetic-agent-a"
+    ],
+    "relatedProtocols": [],
+    "sourcePages": [],
+    "version": "synthetic",
+    "updated": "2026-10-23"
+  },
+  {
+    "id": "synthetic-protocol-4",
+    "code": "M4",
+    "title": "Synthetic Altered Awareness Pathway",
+    "category": "Medical",
+    "subcategory": "Synthetic",
+    "population": "Adult",
+    "level": "ALS",
+    "tags": [
+      "synthetic"
+    ],
+    "overview": "Fictional pathway for the PULSE demonstration. Synthetic Altered Awareness Pathway contains placeholder steps only and is not derived from any agency.",
+    "allLevels": [
+      "Synthetic step one for synthetic altered awareness pathway (placeholder).",
+      "Synthetic step two (placeholder).",
+      "Synthetic step three (placeholder)."
+    ],
+    "medications": [],
+    "relatedProtocols": [],
+    "sourcePages": [],
+    "version": "synthetic",
+    "updated": "2026-10-23"
+  },
+  {
+    "id": "synthetic-protocol-5",
+    "code": "P5",
+    "title": "Synthetic Child Assessment Pathway",
+    "category": "Pediatric",
+    "subcategory": "Synthetic",
+    "population": "Pediatric",
+    "level": "ALS",
+    "tags": [
+      "synthetic"
+    ],
+    "overview": "Fictional pathway for the PULSE demonstration. Synthetic Child Assessment Pathway contains placeholder steps only and is not derived from any agency.",
+    "allLevels": [
+      "Synthetic step one for synthetic child assessment pathway (placeholder).",
+      "Synthetic step two (placeholder).",
+      "Synthetic step three (placeholder)."
+    ],
+    "medications": [],
+    "relatedProtocols": [],
+    "sourcePages": [],
+    "version": "synthetic",
+    "updated": "2026-10-23"
+  },
+  {
+    "id": "synthetic-protocol-6",
+    "code": "OB6",
+    "title": "Synthetic Delivery Pathway",
+    "category": "Obstetrics",
+    "subcategory": "Synthetic",
+    "population": "Adult",
+    "level": "ALS",
+    "tags": [
+      "synthetic"
+    ],
+    "overview": "Fictional pathway for the PULSE demonstration. Synthetic Delivery Pathway contains placeholder steps only and is not derived from any agency.",
+    "allLevels": [
+      "Synthetic step one for synthetic delivery pathway (placeholder).",
+      "Synthetic step two (placeholder).",
+      "Synthetic step three (placeholder)."
+    ],
+    "medications": [
+      "synthetic-agent-a"
+    ],
+    "relatedProtocols": [],
+    "sourcePages": [],
+    "version": "synthetic",
+    "updated": "2026-10-23"
+  },
+  {
+    "id": "synthetic-protocol-7",
+    "code": "T7",
+    "title": "Synthetic Injury Pathway",
+    "category": "Trauma",
+    "subcategory": "Synthetic",
+    "population": "Adult",
+    "level": "ALS",
+    "tags": [
+      "synthetic"
+    ],
+    "overview": "Fictional pathway for the PULSE demonstration. Synthetic Injury Pathway contains placeholder steps only and is not derived from any agency.",
+    "allLevels": [
+      "Synthetic step one for synthetic injury pathway (placeholder).",
+      "Synthetic step two (placeholder).",
+      "Synthetic step three (placeholder)."
+    ],
+    "medications": [],
+    "relatedProtocols": [],
+    "sourcePages": [],
+    "version": "synthetic",
+    "updated": "2026-10-23"
+  },
+  {
+    "id": "synthetic-protocol-8",
+    "code": "Proc8",
+    "title": "Synthetic Access Procedure",
+    "category": "Procedures",
+    "subcategory": "Synthetic",
+    "population": "Adult",
+    "level": "ALS",
+    "tags": [
+      "synthetic"
+    ],
+    "overview": "Fictional pathway for the PULSE demonstration. Synthetic Access Procedure contains placeholder steps only and is not derived from any agency.",
+    "allLevels": [
+      "Synthetic step one for synthetic access procedure (placeholder).",
+      "Synthetic step two (placeholder).",
+      "Synthetic step three (placeholder)."
+    ],
+    "medications": [],
+    "relatedProtocols": [],
+    "sourcePages": [],
+    "version": "synthetic",
+    "updated": "2026-10-23"
+  },
+  {
+    "id": "synthetic-protocol-9",
+    "code": "G9",
+    "title": "Synthetic Handoff Guideline",
+    "category": "Guidelines",
+    "subcategory": "Synthetic",
+    "population": "Adult",
+    "level": "ALS",
+    "tags": [
+      "synthetic"
+    ],
+    "overview": "Fictional pathway for the PULSE demonstration. Synthetic Handoff Guideline contains placeholder steps only and is not derived from any agency.",
+    "allLevels": [
+      "Synthetic step one for synthetic handoff guideline (placeholder).",
+      "Synthetic step two (placeholder).",
+      "Synthetic step three (placeholder)."
+    ],
+    "medications": [
+      "synthetic-agent-a"
+    ],
+    "relatedProtocols": [],
+    "sourcePages": [],
+    "version": "synthetic",
+    "updated": "2026-10-23"
+  }
+]

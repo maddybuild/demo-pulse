@@ -1,0 +1,92 @@
+{
+  "id": "pulse-demo",
+  "displayName": "PULSE Demo",
+  "storagePrefix": "pdemo-pulse",
+  "terminology": {
+    "protocolDocument": "protocol manual",
+    "medicalControl": "medical control"
+  },
+  "brand": {
+    "prefix": "PULSE",
+    "suffix": "DEMO",
+    "tagline": "— Synthetic demonstration —",
+    "logoAlt": "PULSE Demo"
+  },
+  "theme": {
+    "themeColor": "#0f3d5e",
+    "backgroundColor": "#0f3d5e"
+  },
+  "description": "Commercial demonstration of the PULSE platform. Every protocol, medication and number is synthetic. Not clinical guidance.",
+  "contentStatus": "synthetic",
+  "banner": "DEMONSTRATION — SYNTHETIC CONTENT — NOT CLINICAL GUIDANCE",
+  "disclaimer": {
+    "title": "Demonstration Notice",
+    "paragraphs": [
+      [
+        {
+          "text": "PULSE Demo shows how an agency edition of the PULSE platform looks and behaves. All content is "
+        },
+        {
+          "text": "synthetic",
+          "strong": true
+        },
+        {
+          "text": ": it was written for this demonstration, is not derived from any agency, and must never be used for patient care."
+        }
+      ]
+    ],
+    "acknowledgment": "I understand this is a demonstration with synthetic content, not clinical guidance.",
+    "continueLabel": "Continue to PULSE Demo"
+  },
+  "features": {
+    "updates": false,
+    "education": false,
+    "areaFamiliarization": false,
+    "phaseGuide": false,
+    "segs": false,
+    "selfStudy": false,
+    "skillsQualification": false,
+    "logistics": false,
+    "ambulanceMinimums": false,
+    "hospitalDirectory": false,
+    "sops": false,
+    "support": false,
+    "contactInformation": false,
+    "quickLinks": false,
+    "forms": false,
+    "workOrders": false,
+    "paycheckCalculator": false,
+    "dosingTools": true,
+    "cogLibrary": false
+  },
+  "dosing": {
+    "adultWeightKg": 50,
+    "lbsPerKg": 2,
+    "syringeSizesMl": [
+      1,
+      5,
+      10
+    ],
+    "rounding": {
+      "dose": {
+        "threshold": 5,
+        "below": 3,
+        "atOrAbove": 0
+      },
+      "volume": {
+        "threshold": 2,
+        "below": 4,
+        "atOrAbove": 1
+      },
+      "pumpRate": {
+        "threshold": 20,
+        "below": 3,
+        "atOrAbove": 0
+      }
+    }
+  },
+  "platform": {
+    "requires": ">=0.1.0 <0.2.0"
+  },
+  "contentVersion": "0.1.0-demo"
+}
